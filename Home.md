@@ -1,1 +1,3 @@
-Welcome to the xsloader wiki!
+浏览器端的JavaScript及css等资源的模块化加载工具，根据AMD协议编写，借鉴了requirejs。
+<br>
+**建议：**服务器端的配置文件关闭http缓存或者设置很短的缓存期限，这样可以更好的控制不同资源的版本，从而更好的避免浏览器缓存的影响。
