@@ -1,5 +1,5 @@
 ## 简介
-浏览器端的JavaScript及css等资源的模块化加载工具，根据AMD协议编写，借鉴了requirejs。
+浏览器端的JavaScript及css等资源的模块化加载工具，根据AMD规范编写，借鉴了requirejs。
 ## 兼容性
 模块加载功能支持IE6+及各个主流浏览器
 <br><br>
